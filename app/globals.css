@@ -1,0 +1,113 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Brand */
+  --color-primary: #1447E6;
+  --color-primary-hover: #0F35B8;
+  --color-primary-light: #E8EEFE;
+
+  --color-secondary: #F5720E;
+  --color-secondary-hover: #D9600A;
+  --color-secondary-light: #FEF0E4;
+
+  --color-success: #16A34A;
+  --color-success-light: #E7F7ED;
+
+  --color-warning: #D97706;
+  --color-warning-light: #FEF3E2;
+
+  --color-danger: #DC2626;
+  --color-danger-light: #FDECEC;
+
+  --color-info: #0284C7;
+  --color-info-light: #E5F4FC;
+
+  --color-background: #F4F6FA;
+  --color-surface: #FFFFFF;
+  --color-card: #FFFFFF;
+  --color-border: #E6E9F0;
+  --color-muted: #6B7385;
+  --color-hover: #F0F3FA;
+
+  --color-text: #10121A;
+  --color-text-secondary: #5C6272;
+
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+.dark {
+  --color-primary: #4C7DFF;
+  --color-primary-hover: #6B93FF;
+  --color-primary-light: #16213F;
+
+  --color-secondary: #FF8A3D;
+  --color-secondary-hover: #FFA25F;
+  --color-secondary-light: #2E2013;
+
+  --color-success: #34D07C;
+  --color-success-light: #123321;
+
+  --color-warning: #F5A524;
+  --color-warning-light: #332707;
+
+  --color-danger: #F0554F;
+  --color-danger-light: #331615;
+
+  --color-info: #38BDF8;
+  --color-info-light: #0E2C3A;
+
+  --color-background: #0A0D16;
+  --color-surface: #10131E;
+  --color-card: #141826;
+  --color-border: #232838;
+  --color-muted: #8B93A7;
+  --color-hover: #1A1F2E;
+
+  --color-text: #F2F4F8;
+  --color-text-secondary: #A6ACBD;
+}
+
+* {
+  border-color: var(--color-border);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-text);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 999px;
+}
+
+/* focus ring for accessibility */
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    var(--color-hover) 25%,
+    var(--color-border) 37%,
+    var(--color-hover) 63%
+  );
+  background-size: 800px 100%;
+}
